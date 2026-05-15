@@ -1,0 +1,160 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #222;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+.navbar a:hover {
+  color: #f0ad4e;
+}
+
+/* Homepage Hero */
+header {
+  background: url('../HotelReservation/assets/home.jpg') no-repeat center center;
+  background-size: cover;       /* fills screen */
+  background-attachment: fixed; /* parallax effect */
+  min-height: 100vh;            /* full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 0 20px;
+}
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+header .btn {
+  background: #f0ad4e;
+  color: #000;
+  padding: 12px 25px;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+}
+header .btn:hover {
+  background: #d98c1a;
+}
+
+/* Forms (Login/Register/Reserve) */
+form {
+  max-width: 400px;
+  margin: 80px auto;
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+form h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+form input, form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+form button:hover {
+  background: #0056b3;
+}
+form p {
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Admin Dashboard */
+.dashboard {
+  display: flex;
+  justify-content: space-around;
+  margin: 50px;
+  flex-wrap: wrap;
+}
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 30%;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+.card h5 {
+  margin-bottom: 10px;
+}
+.card p {
+  margin-bottom: 15px;
+}
+.card a {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #28a745;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.card a:hover {
+  background: #1e7e34;
+}
+
+/* Tables (Admin Lists) */
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+table th {
+  background: #007bff;
+  color: #fff;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .dashboard { flex-direction: column; align-items: center; }
+  .card { width: 80%; }
+  header h1 { font-size: 2rem; }
+}
